@@ -1,46 +1,46 @@
-<！doctype 超文本标记语言>
-<超文本标记语言 朗="zh-CN">
-<头>
-    <元 字符集="UTF-8">
-    <元 姓名="视口" 内容="宽度=设备宽度，初始比例=1.0">
-    <标题>stars5965入口页</标题>
-    <风格>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>stars5965 入口页</title>
+    <style>
         * {
-页边距：0；
-填充：0；
-框大小：边框框；
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
-        身体 {
+        body {
             /* 页面全屏居中布局 */
-宽度：100vw；
-高度：100vh；
-显示：弯曲；
-justify-content：中心；
-            对齐项目: 中心;
-            背景色：#FFFFFF；
-            字体系列: system-ui, 无衬线;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #FFFFFF;
+            font-family: system-ui, sans-serif;
         }
-.星链{
+        .stars-link {
             /* 蓝色高亮文字核心样式 */
-字体大小：48px；
-字体明细：700；
-颜色：#0000cc；
-            文字装饰: 无;
+            font-size: 48px;
+            font-weight: 700;
+            color: #0000cc;
+            text-decoration: none;
             /* 基础微光效果 */
-文本阴影：0012px rg ba(22，93，255，0.4)；
-            过渡: 全部 0.3s 缓解;
-光标：指针；
+            text-shadow: 0 0 12px rgba(22, 93, 255, 0.4);
+            transition: all 0.3s ease;
+            cursor: pointer;
         }
-.星链：盘旋{
+        .stars-link:hover {
             /* 鼠标悬浮反馈效果 */
-颜色：#0000cc；
-            文本阴影: 0 0 20PX RGBA(22, 93, 255, 0.7);
-变化：规模(1.05)；
+            color: #0000cc;
+            text-shadow: 0 0 20px rgba(22, 93, 255, 0.7);
+            transform: scale(1.05);
         }
-    </</风格>
-</头>
-<身体>
-        <！--可点击的蓝色stars5965链接-->
-    <<一个 href="https://stars5965.cn" 班级="stars-link">stars5965</一个>
-</身体>
-</超文本标记语言>
+    </style>
+</head>
+<body>
+    <!-- 可点击的蓝色stars5965链接 -->
+    <a href="https://stars5965.cn" class="stars-link">stars5965</a>
+</body>
+</html>
