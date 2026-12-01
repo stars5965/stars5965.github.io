@@ -98,7 +98,9 @@ margin: 0 12px;
             flex-direction: column;
             text-align: center;
             padding: 0 20px;
-            background: linear-gradient(135deg, #0f172a 0%, #16213e 100%);
+            background: linear-gradient(135deg, rgba(15,23,42,0.85) 0%, rgba(22,33,62,0.85) 100%), url("stars5965.png");
+            background-size: cover;
+            background-position: center;
             position: relative;
         }
 
@@ -107,12 +109,12 @@ margin: 0 12px;
             position: absolute;
             width: 100%;
             height: 100%;
-            background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm29-46c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm15 24c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5z' fill='%230000cc' fill-opacity='0.06' fill-rule='evenodd'/%3E%3C/svg%3E");
-}
+background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm29-46c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm15 24c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5z' fill='%230000cc' fill-opacity='0.06' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
 
         .banner h1 {
             font-size: 56px;
-            margin-bottom: 16px;
+margin-bottom: 16px;
             background: linear-gradient(90deg, var(--main), var(--main-light));
             -webkit-background-clip: text;
             color: transparent;
@@ -151,9 +153,9 @@ margin: 0 12px;
         }
 
         .ip-box {
-background: var(--glass);
+            background: var(--glass);
             border: 1px solid var(--border);
-            padding: 14px 28px;
+padding: 14px 28px;
             border-radius: 50px;
             backdrop-filter: blur(8px);
             display: flex;
@@ -193,11 +195,10 @@ background: var(--glass);
         }
 
         .title {
-text-align: center;
+            text-align: center;
             margin-bottom: 60px;
         }
-
-        .title h2 {
+.title h2 {
             font-size: 36px;
             margin-bottom: 12px;
             color: var(--main-light);
@@ -238,12 +239,12 @@ text-align: center;
         .card h3 {
             font-size: 20px;
             margin-bottom: 12px;
-}
+        }
 
         .card p {
             opacity: 0.75;
             line-height: 1.7;
-            font-size: 15px;
+font-size: 15px;
         }
 
         /* 玩法模式 */
@@ -272,6 +273,17 @@ text-align: center;
         }
 
         /* 团队展示 */
+        .owner-row {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 25px;
+        }
+
+        .owner-row .staff-card {
+            max-width: 240px;
+            width: 100%;
+        }
+
         .staff-grid {
             display: grid;
             grid-template-columns: repeat(4,1fr);
@@ -279,11 +291,11 @@ text-align: center;
         }
 
         .staff-card {
-            text-align: center;
+text-align: center;
             background: var(--glass);
             border: 1px solid var(--border);
             border-radius: 16px;
-padding: 25px 15px;
+            padding: 25px 15px;
         }
 
         .staff-avatar {
@@ -321,13 +333,13 @@ padding: 25px 15px;
         .rule-box {
             background: var(--glass);
             border: 1px solid var(--border);
-            border-radius: 16px;
+border-radius: 16px;
             padding: 40px;
         }
 
         .rule-box p {
             line-height: 2;
-margin-bottom: 12px;
+            margin-bottom: 12px;
             opacity: 0.9;
         }
 
@@ -366,10 +378,10 @@ margin-bottom: 12px;
 
         /* 底部 */
         footer {
-            background: #0b1220;
+background: #0b1220;
             border-top: 1px solid var(--border);
             padding: 50px 20px 30px;
-text-align: center;
+            text-align: center;
         }
 
         .footer-info {
@@ -414,11 +426,11 @@ text-align: center;
 
         /* 加群二维码 */
         .join-box {
-            max-width: 360px;
+max-width: 360px;
             margin: 0 auto;
             background: var(--glass);
             border: 1px solid var(--border);
-border-radius: 20px;
+            border-radius: 20px;
             padding: 30px;
             text-align: center;
         }
@@ -441,11 +453,21 @@ border-radius: 20px;
             color: var(--main-light);
         }
 
+        /* 粒子特效画布 */
+        #particle-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+        }
+
         /* 移动端适配 */
         @media (max-width:900px) {
             .about-grid {grid-template-columns: repeat(2,1fr);}
             .staff-grid {grid-template-columns: repeat(2,1fr);}
-        }
+}
 
         @media (max-width:600px) {
             .nav-menu {display: none;}
@@ -454,11 +476,13 @@ border-radius: 20px;
             .about-grid, .game-list {grid-template-columns: 1fr;}
             .staff-grid {grid-template-columns: 1fr 1fr;}
             .section {padding: 50px 15px;}
-.title h2 {font-size: 28px;}
+            .title h2 {font-size: 28px;}
         }
     </style>
 </head>
 <body>
+    <canvas id="particle-canvas"></canvas>
+
     <!-- 导航栏 -->
     <nav>
         <div class="nav-container">
@@ -473,7 +497,7 @@ border-radius: 20px;
                 <a href="#faq">常见问题</a>
             </div>
             <div class="mobile-btn"><i class="fas fa-bars"></i></div>
-        </div>
+</div>
     </nav>
 
     <!-- 首页横幅 -->
@@ -483,7 +507,7 @@ border-radius: 20px;
         <!-- ==================== 可改：简介 ==================== -->
         <p>高防稳定 | 纯净生存 | 趣味RPG | 自由建造 | 无套路公益服务器<br>多年稳定开服，千人在线，打造最舒适的MC联机社区</p>
         <div class="server-status">
-<div class="status-dot"></div>
+            <div class="status-dot"></div>
             <span>服务器正常运行 · 在线玩家：<span id="online-count">0</span>/1000</span>
         </div>
         <div class="ip-box">
@@ -500,7 +524,7 @@ border-radius: 20px;
             <p>专注打造低延迟、高稳定、零套路的我的世界多人联机服务器，支持千人同时在线，适合新手与老玩家长期游玩</p>
         </div>
         <div class="about-grid">
-            <div class="card">
+<div class="card">
                 <i class="fas fa-shield-alt"></i>
                 <h3>高防稳定</h3>
                 <p>采用企业级高防服务器，有效防御各类攻击，超低延迟、稳定不掉线，全天候24小时开放，节假日不休服。</p>
@@ -509,7 +533,7 @@ border-radius: 20px;
                 <i class="fas fa-gem"></i>
                 <h3>纯净玩法</h3>
                 <p>无变态氪金道具、无强制消费，平衡生存与RPG玩法，所有特色玩法均可免费体验，拒绝快餐服、跑路服。</p>
-</div>
+            </div>
             <div class="card">
                 <i class="fas fa-users"></i>
                 <h3>活跃社区</h3>
@@ -529,7 +553,7 @@ border-radius: 20px;
                 <h3>原版纯净生存</h3>
                 <p>还原官方原版生存体验，无魔改、无乱改配方，保留MC原汁原味的挖矿、建造、开荒乐趣，适合喜欢原版生存的玩家。支持多人联机合租基地、互助开荒。</p>
             </div>
-            <div class="game-item">
+<div class="game-item">
                 <h3>轻量RPG冒险</h3>
                 <p>添加平衡RPG系统、专属副本、武器附魔、宠物系统，难度适中不破坏原版平衡，通关副本可获取特色装饰、生存道具，增加游戏趣味性。</p>
             </div>
@@ -538,7 +562,7 @@ border-radius: 20px;
                 <p>开放超大建筑地图，无地形限制、无建造禁令，支持玩家自由创作城堡、城市、红石机械，优秀建筑可收录官网展示、获得专属称号奖励。</p>
             </div>
             <div class="game-item">
-<h3>趣味休闲玩法</h3>
+                <h3>趣味休闲玩法</h3>
                 <p>内置钓鱼竞赛、资源世界、随机传送、领地保护、背包备份等便民插件，杜绝熊孩子破坏，保障玩家建筑与资源安全，游玩体验极佳。</p>
             </div>
         </div>
@@ -550,13 +574,17 @@ border-radius: 20px;
             <h2>服务器管理团队</h2>
             <p>专业负责的运营团队，高效处理玩家问题，维护服务器秩序</p>
         </div>
-        <div class="staff-grid">
+        <!-- 服主：置顶居中 -->
+        <div class="owner-row">
             <div class="staff-card">
                 <div class="staff-avatar"><img src="stars5965.png" alt="stars5965头像"></div>
                 <!-- ==================== 可改：服主名称 / 等级 ==================== -->
                 <h4>stars5965</h4>
-                <span>服主:管理员4级</span>
+<span>服主:管理员4级</span>
             </div>
+        </div>
+        <!-- 其余管理员 -->
+        <div class="staff-grid">
             <div class="staff-card">
                 <div class="staff-avatar"><img src="ctarc5695.png" alt="ctarc5695头像"></div>
                 <!-- ==================== 可改：管理员名称 / 等级 ==================== -->
@@ -564,15 +592,21 @@ border-radius: 20px;
                 <span>管理员3级</span>
             </div>
             <div class="staff-card">
-<div class="staff-avatar"><img src="starry_sky9178.png" alt="starry_sky9178头像"></div>
+                <div class="staff-avatar"><img src="starry_sky9178.png" alt="starry_sky91头像"></div>
                 <!-- ==================== 可改：管理员名称 / 等级 ==================== -->
-                <h4>starry_sky9178</h4>
+                <h4>starry_sky91</h4>
                 <span>管理员2级</span>
             </div>
             <div class="staff-card">
                 <div class="staff-avatar"><img src="kill567013.png" alt="kill567013头像"></div>
                 <!-- ==================== 可改：管理员名称 / 等级 ==================== -->
                 <h4>kill567013</h4>
+                <span>管理员2级</span>
+</div>
+            <div class="staff-card">
+                <div class="staff-avatar"><img src="1.png" alt="未知头像"></div>
+                <!-- ==================== 可改：管理员名称 / 等级（名字、头像待补充） ==================== -->
+                <h4>未知</h4>
                 <span>管理员2级</span>
             </div>
         </div>
@@ -589,11 +623,11 @@ border-radius: 20px;
             <p>2、进入服务器前必须先加入官方QQ群（群号：707360551），未进群不予进服。</p>
             <p>3、入群后必须将本群昵称修改为本人的 MC 正版游戏名称，便于管理与联系。</p>
             <p>4、必须下载群文件中提供的手机版或电脑版服务器整合包后再进入游戏，请勿使用来历不明的第三方整合包。</p>
-<p>5、允许使用矿透类资源包；但严禁使用任何模组（MOD）开挂、外挂、透视客户端、变速、刷物品等作弊手段，违者按情节禁言、封禁处理。</p>
+            <p>5、允许使用矿透类资源包；但严禁使用任何模组（MOD）开挂、外挂、透视客户端、变速、刷物品等作弊手段，违者按情节禁言、封禁处理。</p>
             <p>6、禁止恶意破坏他人建筑、偷盗他人物品、炸图骚扰，违规将视情节禁言、封禁、回档处理。</p>
             <p>7、禁止刷屏、辱骂、引战、传播不良信息、广告、涉黄涉暴内容，维护社区文明氛围。</p>
             <p>8、禁止利用游戏BUG恶意刷取资源、卡权限，发现BUG请及时联系管理上报，恶意利用直接封禁。</p>
-            <p>9、禁止私自宣传外服、引流、拉群、倒卖服务器道具，一经发现永久拉黑。</p>
+<p>9、禁止私自宣传外服、引流、拉群、倒卖服务器道具，一经发现永久拉黑。</p>
             <p>10、管理团队拥有最终裁决权，所有玩家一律平等，规则对全体玩家生效。</p>
         </div>
     </section>
@@ -612,11 +646,11 @@ border-radius: 20px;
             </div>
             <div class="faq-item">
                 <div class="faq-q">进服需要满足哪些条件？ <i class="fas fa-chevron-down"></i></div>
-<div class="faq-a">必须先加入官方QQ群（707360551），把群昵称改为本人的 MC 正版游戏名称，再从群文件下载对应手机版或电脑版整合包，方可进入服务器。</div>
+                <div class="faq-a">必须先加入官方QQ群（707360551），把群昵称改为本人的 MC 正版游戏名称，再从群文件下载对应手机版或电脑版整合包，方可进入服务器。</div>
             </div>
             <div class="faq-item">
                 <div class="faq-q">服务器整合包在哪里下载？ <i class="fas fa-chevron-down"></i></div>
-                <div class="faq-a">手机版 / 电脑版服务器整合包均在官方QQ群（707360551）的群文件中下载；进服后请勿加装任何作弊模组（MOD）开挂，矿透类资源包可以使用。</div>
+<div class="faq-a">手机版 / 电脑版服务器整合包均在官方QQ群（707360551）的群文件中下载；进服后请勿加装任何作弊模组（MOD）开挂，矿透类资源包可以使用。</div>
             </div>
             <div class="faq-item">
                 <div class="faq-q">建筑被熊/物品丢失怎么办？ <i class="fas fa-chevron-down"></i></div>
@@ -632,14 +666,14 @@ border-radius: 20px;
 
     <!-- 加群二维码 -->
     <section class="section" id="join">
-<div class="title">
+        <div class="title">
             <h2>加入玩家社群</h2>
             <p>扫码加入官方QQ群，下载手机版 / 电脑版服务器整合包，获取最新开服公告与活动通知</p>
         </div>
         <div class="join-box">
             <img class="qr" src="0.png" alt="QQ群二维码">
             <div class="qr-group">群号：<b>707360551</b></div>
-        </div>
+</div>
     </section>
 
     <!-- 底部 -->
@@ -663,7 +697,8 @@ border-radius: 20px;
         // ===== 在线人数：0 ~ 1000 区间动态刷新 =====
         var MAX_PLAYERS = 1000;
         var onlineEl = document.getElementById("online-count");
-function randomPlayerCount() {
+
+        function randomPlayerCount() {
             return Math.floor(Math.random() * (MAX_PLAYERS + 1));
         }
 
@@ -672,7 +707,59 @@ function randomPlayerCount() {
         }
 
         refreshOnline();
-        setInterval(refreshOnline, 5000);
+setInterval(refreshOnline, 5000);
+
+        // ===== 鼠标滑动 / 点击粒子特效（颜色 0000cc，逐渐变透明） =====
+        var pc = document.getElementById("particle-canvas");
+        var pctx = pc.getContext("2d");
+        function resizeCanvas(){ pc.width = window.innerWidth; pc.height = window.innerHeight; }
+        resizeCanvas();
+        window.addEventListener("resize", resizeCanvas);
+
+        var particles = [];
+        var PARTICLE_RGB = "0,0,204"; // #0000cc
+
+        function spawnParticles(x, y, count){
+            for(var i = 0; i < count; i++){
+                particles.push({
+                    x: x,
+                    y: y,
+                    vx: (Math.random() - 0.5) * 1.6,
+                    vy: (Math.random() - 0.5) * 1.6,
+                    r: Math.random() * 3 + 1.5,
+                    alpha: 1,
+                    decay: Math.random() * 0.015 + 0.008 // 越小淡出越慢
+                });
+            }
+        }
+
+        window.addEventListener("mousemove", function(e){
+            spawnParticles(e.clientX, e.clientY, 2);
+});
+
+        window.addEventListener("click", function(e){
+            spawnParticles(e.clientX, e.clientY, 14);
+        });
+
+        function particleLoop(){
+            pctx.clearRect(0, 0, pc.width, pc.height);
+            for(var i = particles.length - 1; i >= 0; i--){
+                var p = particles[i];
+                p.x += p.vx;
+                p.y += p.vy;
+                p.alpha -= p.decay;
+                if(p.alpha <= 0){
+                    particles.splice(i, 1);
+                    continue;
+                }
+                pctx.beginPath();
+                pctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                pctx.fillStyle = "rgba(" + PARTICLE_RGB + "," + p.alpha + ")";
+                pctx.fill();
+            }
+            requestAnimationFrame(particleLoop);
+        }
+        particleLoop();
 
         // ===== 复制官方QQ群号 =====
         var GROUP_QR = "707360551";
