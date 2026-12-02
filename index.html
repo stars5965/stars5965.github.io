@@ -709,7 +709,7 @@ max-width: 360px;
         refreshOnline();
 setInterval(refreshOnline, 5000);
 
-        // ===== 鼠标滑动 / 点击粒子特效（颜色 0000cc，逐渐变透明） =====
+        // ===== 粒子特效（颜色 #0000cc） =====
         var pc = document.getElementById("particle-canvas");
         var pctx = pc.getContext("2d");
         function resizeCanvas(){ pc.width = window.innerWidth; pc.height = window.innerHeight; }
@@ -719,39 +719,79 @@ setInterval(refreshOnline, 5000);
         var particles = [];
         var PARTICLE_RGB = "0,0,204"; // #0000cc
 
+        // 鼠标点击爆出粒子
         function spawnParticles(x, y, count){
             for(var i = 0; i < count; i++){
                 particles.push({
+                    type: "burst",
                     x: x,
                     y: y,
                     vx: (Math.random() - 0.5) * 1.6,
                     vy: (Math.random() - 0.5) * 1.6,
                     r: Math.random() * 3 + 1.5,
                     alpha: 1,
-                    decay: Math.random() * 0.015 + 0.008 // 越小淡出越慢
+                    decay: Math.random() * 0.015 + 0.008
                 });
             }
         }
 
+        // 顶部飘落粒子：一直飘到页面最底部才开始变淡
+        function spawnFallingParticle(){
+particles.push({
+                type: "fall",
+                x: Math.random() * window.innerWidth,
+                y: -10,
+                vx: (Math.random() - 0.5) * 0.35,
+                vy: Math.random() * 0.7 + 0.35,
+                r: Math.random() * 2.2 + 1.2,
+                alpha: Math.random() * 0.35 + 0.25,
+                fadeStart: false,
+                decay: Math.random() * 0.012 + 0.008
+            });
+        }
+
         window.addEventListener("mousemove", function(e){
             spawnParticles(e.clientX, e.clientY, 2);
-});
+        });
 
         window.addEventListener("click", function(e){
             spawnParticles(e.clientX, e.clientY, 14);
         });
 
+        // 控制飘落粒子数量（已加密：同屏上限 30，生成间隔 450ms）
+        setInterval(function(){
+            var fallingCount = particles.filter(function(p){ return p.type === "fall"; }).length;
+            if(fallingCount < 30){
+                spawnFallingParticle();
+            }
+        }, 450);
+
         function particleLoop(){
-            pctx.clearRect(0, 0, pc.width, pc.height);
+pctx.clearRect(0, 0, pc.width, pc.height);
+            var pageBottom = document.documentElement.scrollHeight;
+
             for(var i = particles.length - 1; i >= 0; i--){
                 var p = particles[i];
                 p.x += p.vx;
                 p.y += p.vy;
-                p.alpha -= p.decay;
-                if(p.alpha <= 0){
+
+                if(p.type === "fall"){
+                    // 到达网站最底部后，才开始逐渐变淡
+                    if(p.y >= pageBottom - 20){
+                        p.fadeStart = true;
+                    }
+                    if(p.fadeStart){
+                        p.alpha -= p.decay;
+                    }
+                }else{
+                    p.alpha -= p.decay;
+                }
+
+                if(p.alpha <= 0 || p.y > pageBottom + 30){
                     particles.splice(i, 1);
                     continue;
                 }
+
                 pctx.beginPath();
                 pctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
                 pctx.fillStyle = "rgba(" + PARTICLE_RGB + "," + p.alpha + ")";
@@ -788,4 +828,4 @@ setInterval(refreshOnline, 5000);
         })
     </script>
 </body>
-</html>
+            </html>
