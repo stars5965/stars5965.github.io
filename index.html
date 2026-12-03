@@ -72,7 +72,7 @@ color: #fff;
             color: #fff;
             text-decoration: none;
 margin: 0 12px;
-            font-size: 15px;
+font-size: 15px;
             opacity: 0.9;
             transition: 0.3s;
         }
@@ -110,7 +110,7 @@ margin: 0 12px;
             width: 100%;
             height: 100%;
 background: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm29-46c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm15 24c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5z' fill='%230000cc' fill-opacity='0.06' fill-rule='evenodd'/%3E%3C/svg%3E");
-        }
+}
 
         .banner h1 {
             font-size: 56px;
@@ -152,6 +152,72 @@ margin-bottom: 16px;
             50% {opacity: 0.3;}
         }
 
+        .server-panel {
+display: flex;
+            gap: 16px;
+            align-items: flex-start;
+            max-width: 600px;
+            width: 100%;
+            background: var(--glass);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 16px 20px;
+            backdrop-filter: blur(8px);
+            z-index: 2;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .server-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 12px;
+            image-rendering: pixelated;
+            background: #273444;
+            flex: none;
+            object-fit: cover;
+        }
+
+        .server-meta {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .server-meta-top {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+
+        .server-version {
+            font-size: 13px;
+            opacity: 0.7;
+color: var(--main-light);
+        }
+
+        .server-motd {
+            font-size: 14px;
+            line-height: 1.6;
+            opacity: 0.85;
+            white-space: pre-line;
+            word-break: break-word;
+            margin-bottom: 8px;
+        }
+
+        .server-latency {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            opacity: 0.8;
+            flex-wrap: wrap;
+        }
+
+        .server-latency b {
+            color: var(--main-light);
+        }
+
         .ip-box {
             background: var(--glass);
             border: 1px solid var(--border);
@@ -172,7 +238,7 @@ padding: 14px 28px;
         }
 
         .copy-btn {
-            padding: 6px 16px;
+padding: 6px 16px;
             background: var(--main);
             border: none;
             border-radius: 30px;
@@ -218,7 +284,7 @@ padding: 14px 28px;
         }
 
         .card {
-            background: var(--glass);
+background: var(--glass);
             border: 1px solid var(--border);
             border-radius: 16px;
             padding: 30px;
@@ -263,7 +329,7 @@ font-size: 15px;
 
         .game-item h3 {
             font-size: 22px;
-            margin-bottom: 15px;
+margin-bottom: 15px;
             color: var(--main-light);
         }
 
@@ -307,7 +373,7 @@ text-align: center;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 30px;
+font-size: 30px;
             color: var(--main-light);
             overflow: hidden;
         }
@@ -353,7 +419,7 @@ border-radius: 16px;
         }
 
         .faq-q {
-            padding: 18px 25px;
+padding: 18px 25px;
             cursor: pointer;
             display: flex;
             justify-content: space-between;
@@ -397,7 +463,7 @@ background: #0b1220;
 
         .footer-info p {
             opacity: 0.7;
-            line-height: 1.8;
+line-height: 1.8;
         }
 
         .footer-link {
@@ -442,7 +508,7 @@ max-width: 360px;
             margin-bottom: 18px;
             display: block;
             margin-left: auto;
-            margin-right: auto;
+margin-right: auto;
         }
 
         .join-box .qr-group {
@@ -481,7 +547,7 @@ max-width: 360px;
     </style>
 </head>
 <body>
-    <canvas id="particle-canvas"></canvas>
+<canvas id="particle-canvas"></canvas>
 
     <!-- 导航栏 -->
     <nav>
@@ -507,13 +573,30 @@ max-width: 360px;
         <!-- ==================== 可改：简介 ==================== -->
         <p>高防稳定 | 纯净生存 | 趣味RPG | 自由建造 | 无套路公益服务器<br>多年稳定开服，千人在线，打造最舒适的MC联机社区</p>
         <div class="server-status">
-            <div class="status-dot"></div>
-            <span>服务器正常运行 · 在线玩家：<span id="online-count">0</span>/1000</span>
+            <div class="status-dot" id="status-dot"></div>
+<span>
+                <span id="status-label">状态获取中…</span>
+                <span> · 在线玩家：<span id="online-count">-</span>/<span id="online-max">…</span></span>
+            </span>
+        </div>
+        <div class="server-panel" id="server-panel" style="display:none;">
+            <img id="server-icon" class="server-icon" alt="服务器头像">
+            <div class="server-meta">
+                <div class="server-meta-top">
+                    <span id="server-version" class="server-version"></span>
+                </div>
+                <div id="server-motd" class="server-motd"></div>
+                <div class="server-latency">
+                    <span>最小延迟 <b id="lat-min">—</b> ms</span>
+                    <span>当前延迟 <b id="lat-now">—</b> ms</span>
+                    <span>最大延迟 <b id="lat-max">—</b> ms</span>
+                </div>
+            </div>
         </div>
         <div class="ip-box">
             <!-- ==================== 可改：服务器 IP / 群号 ==================== -->
             <span class="ip-text">服务器IP：进群获取 官方QQ群：707360551</span>
-            <button class="copy-btn" onclick="copyGroup()">复制群号</button>
+<button class="copy-btn" onclick="copyGroup()">复制群号</button>
         </div>
     </section>
 
@@ -545,7 +628,7 @@ max-width: 360px;
     <!-- 玩法模式 -->
     <section class="section" id="game">
         <div class="title">
-            <h2>核心玩法模式</h2>
+<h2>核心玩法模式</h2>
             <p>多元玩法结合，兼顾休闲建造与趣味冒险，每一位玩家都能找到自己的乐趣</p>
         </div>
         <div class="game-list">
@@ -573,7 +656,7 @@ max-width: 360px;
         <div class="title">
             <h2>服务器管理团队</h2>
             <p>专业负责的运营团队，高效处理玩家问题，维护服务器秩序</p>
-        </div>
+</div>
         <!-- 服主：置顶居中 -->
         <div class="owner-row">
             <div class="staff-card">
@@ -596,7 +679,7 @@ max-width: 360px;
                 <!-- ==================== 可改：管理员名称 / 等级 ==================== -->
                 <h4>starry_sky9178</h4>
                 <span>管理员2级</span>
-            </div>
+</div>
             <div class="staff-card">
                 <div class="staff-avatar"><img src="kill567013.png" alt="kill567013头像"></div>
                 <!-- ==================== 可改：管理员名称 / 等级 ==================== -->
@@ -623,7 +706,7 @@ max-width: 360px;
             <p>2、进入服务器前必须先加入官方QQ群（群号：707360551），未进群不予进服。</p>
             <p>3、入群后必须将本群昵称修改为本人的 MC 正版游戏名称，便于管理与联系。</p>
             <p>4、必须下载群文件中提供的手机版或电脑版服务器整合包后再进入游戏，请勿使用来历不明的第三方整合包。</p>
-            <p>5、允许使用矿透类资源包；但严禁使用任何模组（MOD）开挂、外挂、透视客户端、变速、刷物品等作弊手段，违者按情节禁言、封禁处理。</p>
+<p>5、允许使用矿透类资源包；但严禁使用任何模组（MOD）开挂、外挂、透视客户端、变速、刷物品等作弊手段，违者按情节禁言、封禁处理。</p>
             <p>6、禁止恶意破坏他人建筑、偷盗他人物品、炸图骚扰，有违规将视情节禁言、封禁，回档处理。</p>
             <p>7、禁止刷屏、辱骂、引战、传播不良信息、广告、涉黄涉暴内容，维护社区文明氛围。</p>
             <p>8、禁止利用游戏BUG恶意刷取资源、卡权限，发现BUG请及时联系管理上报，恶意利用直接封禁。</p>
@@ -646,7 +729,7 @@ max-width: 360px;
             </div>
             <div class="faq-item">
                 <div class="faq-q">进服需要满足哪些条件？ <i class="fas fa-chevron-down"></i></div>
-                <div class="faq-a">必须先加入官方QQ群（707360551），把群昵称改为本人的 MC 正版游戏名称，再从群文件下载对应手机版或电脑版整合包，方可进入服务器。</div>
+<div class="faq-a">必须先加入官方QQ群（707360551），把群昵称改为本人的 MC 正版游戏名称，再从群文件下载对应手机版或电脑版整合包，方可进入服务器。</div>
             </div>
             <div class="faq-item">
                 <div class="faq-q">服务器整合包在哪里下载？ <i class="fas fa-chevron-down"></i></div>
@@ -667,7 +750,7 @@ max-width: 360px;
     <!-- 加群二维码 -->
     <section class="section" id="join">
         <div class="title">
-            <h2>加入玩家社群</h2>
+<h2>加入玩家社群</h2>
             <p>扫码加入官方QQ群，下载手机版 / 电脑版服务器整合包，获取最新开服公告与活动通知</p>
         </div>
         <div class="join-box">
@@ -697,20 +780,108 @@ max-width: 360px;
     </footer>
 
     <script>
-        // ===== 在线人数：0 ~ 1000 区间动态刷新 =====
-        var MAX_PLAYERS = 1000;
-        var onlineEl = document.getElementById("online-count");
+        // ===== 对接 MC 服务器真实状态 API（服务器地址：stars5965.cn） =====
+        var SERVER_HOST = "stars5965.cn"; // 可改：服务器域名或IP（含端口写在后面，如 stars5965.cn:25565）
+var onlineEl = document.getElementById("online-count");
+        var maxEl = document.getElementById("online-max");
+        var statusLabelEl = document.getElementById("status-label");
+        var statusDot = document.getElementById("status-dot");
+        var panelEl = document.getElementById("server-panel");
+        var iconEl = document.getElementById("server-icon");
+        var versionEl = document.getElementById("server-version");
+        var motdEl = document.getElementById("server-motd");
+        var latMinEl = document.getElementById("lat-min");
+        var latNowEl = document.getElementById("lat-now");
+        var latMaxEl = document.getElementById("lat-max");
+        var pingHistory = []; // 最近若干次有效延迟(ms)，用于统计最小/最大值
 
-        function randomPlayerCount() {
-            return Math.floor(Math.random() * (MAX_PLAYERS + 1));
+        function updateLatency(ping) {
+            if (typeof ping === "number" && ping >= 0) {
+                pingHistory.push(ping);
+                if (pingHistory.length > 10) pingHistory.shift();
+                latNowEl.textContent = ping;
+                latMinEl.textContent = Math.min.apply(null, pingHistory);
+latMaxEl.textContent = Math.max.apply(null, pingHistory);
+            } else {
+                latNowEl.textContent = "—";
+                if (pingHistory.length) {
+                    latMinEl.textContent = Math.min.apply(null, pingHistory);
+                    latMaxEl.textContent = Math.max.apply(null, pingHistory);
+                } else {
+                    latMinEl.textContent = "—";
+                    latMaxEl.textContent = "—";
+                }
+            }
         }
 
-        function refreshOnline() {
-            onlineEl.textContent = randomPlayerCount();
+        function renderDetail(data) {
+            // 服务器头像（接口返回 base64 data URI）
+            if (data.icon) {
+                iconEl.src = data.icon;
+                iconEl.style.display = "";
+            } else {
+                iconEl.style.display = "none";
+            }
+            // 服务器版本
+            versionEl.textContent = data.version ? "版本：" + data.version : "";
+            // 服务器信息 MOTD：优先带颜色的 html，回退纯文本 clean
+            var motd = data.motd || {};
+            var lines = motd.html || motd.clean || [];
+if (lines.length) {
+                motdEl.innerHTML = lines.join("<br>");
+            } else {
+                motdEl.textContent = "";
+            }
+            // 延迟统计
+            updateLatency(data.ping);
         }
 
-        refreshOnline();
-setInterval(refreshOnline, 5000);
+        function renderStatus(online, onlineCount, maxCount) {
+            if (online) {
+                statusLabelEl.textContent = "服务器正常运行";
+                statusDot.style.background = "#22c55e"; // 在线：绿
+                onlineEl.textContent = onlineCount;
+                maxEl.textContent = (maxCount != null) ? maxCount : "—";
+                panelEl.style.display = "flex";
+            } else {
+                statusLabelEl.textContent = "服务器离线 / 维护中";
+                statusDot.style.background = "#ef4444"; // 离线：红
+                onlineEl.textContent = "0";
+                maxEl.textContent = "—";
+                panelEl.style.display = "none";
+            }
+        }
+
+        async function fetchServerStatus() {
+            try {
+                var controller = new AbortController();
+var timeout = setTimeout(function(){ controller.abort(); }, 8000);
+                var resp = await fetch("https://api.mcsrvstat.us/3/" + SERVER_HOST, { signal: controller.signal });
+                clearTimeout(timeout);
+                if (!resp.ok) throw new Error("HTTP " + resp.status);
+                var data = await resp.json();
+
+                if (data.online) {
+                    var p = data.players || {};
+                    var onlineCount = (typeof p.online === "number") ? p.online : 0;
+                    var maxCount = (typeof p.max === "number") ? p.max : null;
+                    renderStatus(true, onlineCount, maxCount);
+                    renderDetail(data);
+                } else {
+                    renderStatus(false, 0, null);
+                }
+            } catch (err) {
+                // API 不可达 / 超时 / 被跨域拦截时的兜底，不显示随机假数据
+                statusLabelEl.textContent = "状态暂时无法获取";
+                statusDot.style.background = "#94a3b8"; // 未知：灰
+                onlineEl.textContent = "—";
+maxEl.textContent = "—";
+                panelEl.style.display = "none";
+            }
+        }
+
+        fetchServerStatus();
+        setInterval(fetchServerStatus, 60000); // 每 60 秒刷新一次真实状态
 
         // ===== 粒子特效（颜色 #0000cc） =====
         var pc = document.getElementById("particle-canvas");
@@ -733,7 +904,7 @@ setInterval(refreshOnline, 5000);
                     vy: (Math.random() - 0.5) * 1.6,
                     r: Math.random() * 3 + 1.5,
                     alpha: 1,
-                    decay: Math.random() * 0.015 + 0.008
+decay: Math.random() * 0.015 + 0.008
                 });
             }
         }
@@ -764,7 +935,7 @@ particles.push({
         // 控制飘落粒子数量（已加密：同屏上限 30，生成间隔 450ms）
         setInterval(function(){
             var fallingCount = particles.filter(function(p){ return p.type === "fall"; }).length;
-            if(fallingCount < 30){
+if(fallingCount < 30){
                 spawnFallingParticle();
             }
         }, 450);
@@ -797,7 +968,7 @@ pctx.clearRect(0, 0, pc.width, pc.height);
 
                 pctx.beginPath();
                 pctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-                pctx.fillStyle = "rgba(" + PARTICLE_RGB + "," + p.alpha + ")";
+pctx.fillStyle = "rgba(" + PARTICLE_RGB + "," + p.alpha + ")";
                 pctx.fill();
             }
             requestAnimationFrame(particleLoop);
@@ -831,4 +1002,4 @@ pctx.clearRect(0, 0, pc.width, pc.height);
         })
     </script>
 </body>
-                                                 </html>
+</html>
