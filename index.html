@@ -882,11 +882,11 @@ maxEl.textContent = "—";
                 panelEl.style.display = "none";
             } finally {
                 statusFetching = false;
-                scheduleNextPoll(); // 本次返回后，再隔 40 秒拉下一次
+                scheduleNextPoll(); // 本次返回后，再隔 1 秒拉下一次
             }
         }
 
-        var REFRESH_INTERVAL = 40000; // 40 秒轮询间隔（在上一次请求返回后才开始计时）
+        var REFRESH_INTERVAL = 1000; // 1 秒轮询间隔（在上一次请求返回后才开始计时）
         function scheduleNextPoll() {
             setTimeout(fetchServerStatus, REFRESH_INTERVAL);
         }
