@@ -852,10 +852,13 @@ if (lines.length) {
             }
         }
 
+        var statusFetching = false; // 防止上一次请求未返回时重复发起
         async function fetchServerStatus() {
+if (statusFetching) return;
+            statusFetching = true;
             try {
                 var controller = new AbortController();
-var timeout = setTimeout(function(){ controller.abort(); }, 8000);
+                var timeout = setTimeout(function(){ controller.abort(); }, 8000);
                 var resp = await fetch("https://api.mcsrvstat.us/3/" + SERVER_HOST, { signal: controller.signal });
                 clearTimeout(timeout);
                 if (!resp.ok) throw new Error("HTTP " + resp.status);
@@ -872,16 +875,18 @@ var timeout = setTimeout(function(){ controller.abort(); }, 8000);
                 }
             } catch (err) {
                 // API 不可达 / 超时 / 被跨域拦截时的兜底，不显示随机假数据
-                statusLabelEl.textContent = "状态暂时无法获取";
+statusLabelEl.textContent = "状态暂时无法获取";
                 statusDot.style.background = "#94a3b8"; // 未知：灰
                 onlineEl.textContent = "—";
-maxEl.textContent = "—";
+                maxEl.textContent = "—";
                 panelEl.style.display = "none";
+            } finally {
+                statusFetching = false;
             }
         }
 
         fetchServerStatus();
-        setInterval(fetchServerStatus, 60000); // 每 60 秒刷新一次真实状态
+        setInterval(fetchServerStatus, 1000); // 每 1 秒刷新一次真实状态（含延迟面板）
 
         // ===== 粒子特效（颜色 #0000cc） =====
         var pc = document.getElementById("particle-canvas");
@@ -898,13 +903,13 @@ maxEl.textContent = "—";
             for(var i = 0; i < count; i++){
                 particles.push({
                     type: "burst",
-                    x: x,
+x: x,
                     y: y,
                     vx: (Math.random() - 0.5) * 1.6,
                     vy: (Math.random() - 0.5) * 1.6,
                     r: Math.random() * 3 + 1.5,
                     alpha: 1,
-decay: Math.random() * 0.015 + 0.008
+                    decay: Math.random() * 0.015 + 0.008
                 });
             }
         }
@@ -929,13 +934,13 @@ particles.push({
         });
 
         window.addEventListener("click", function(e){
-            spawnParticles(e.clientX, e.clientY, 14);
+spawnParticles(e.clientX, e.clientY, 14);
         });
 
         // 控制飘落粒子数量（已加密：同屏上限 30，生成间隔 450ms）
         setInterval(function(){
             var fallingCount = particles.filter(function(p){ return p.type === "fall"; }).length;
-if(fallingCount < 30){
+            if(fallingCount < 30){
                 spawnFallingParticle();
             }
         }, 450);
@@ -959,7 +964,7 @@ pctx.clearRect(0, 0, pc.width, pc.height);
                     }
                 }else{
                     p.alpha -= p.decay;
-                }
+}
 
                 if(p.alpha <= 0 || p.y > pageBottom + 30){
                     particles.splice(i, 1);
@@ -968,7 +973,7 @@ pctx.clearRect(0, 0, pc.width, pc.height);
 
                 pctx.beginPath();
                 pctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-pctx.fillStyle = "rgba(" + PARTICLE_RGB + "," + p.alpha + ")";
+                pctx.fillStyle = "rgba(" + PARTICLE_RGB + "," + p.alpha + ")";
                 pctx.fill();
             }
             requestAnimationFrame(particleLoop);
